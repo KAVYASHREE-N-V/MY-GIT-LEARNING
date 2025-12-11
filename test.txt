@@ -1,5 +1,13 @@
 GIT LEARNING
 
 git init
+git config --global user.name "username"
+git config --global user.email "user.email@gmail.com"
+
 git clone <url>
-git add <file name> 
+git add <file name>
+git commit -m "your comments"
+git push
+
+git status
+git log --oneline 
