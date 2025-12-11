@@ -1,0 +1,5 @@
+GIT LEARNING
+
+git init
+git clone <url>
+git add <file name> 
